@@ -1,8 +1,12 @@
 ####HuntCode数据库设计
-user: id, username, email, password, avatar, created_time, updated_time, 
+user: id, username, email, password, avatar, created_time, updated_time,
+
 thirdparty: id, identifier, user_id, type, created_time, uppdated_time
+
 project: id, title, intro_content, source_url, user_id, created_time, updated_time, status
+
 star: id, project_id, user_id, created_time
+
 subscrib: id, sub_email, status, created_time
 
 ####用户表
