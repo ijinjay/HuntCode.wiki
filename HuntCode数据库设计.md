@@ -1,15 +1,4 @@
 ####HuntCode数据库设计
-user: id, username, email, password, avatar, created_time, updated_time,
-
-thirdparty: id, identifier, user_id, type, created_time, uppdated_time
-
-project: id, title, intro_content,language, source_url, user_id, created_time, updated_time, status
-
-star: id, project_id, user_id, created_time
-
-subscribe: id, sub_email, status, created_time
-
-comment: id, user_id, project_id, content,created_time
 
 #####用户表(user)
 | 字段名| 类型    |  简介   |
@@ -69,3 +58,15 @@ comment: id, user_id, project_id, content,created_time
 |project_id|long| 项目id|
 |content|string|内容|
 |created_time|datetime|创建时间|
+
+user: id, username, email, password, avatar, created_time, updated_time,
+
+thirdparty: id, identifier, user_id, type, created_time, uppdated_time
+
+project: id, title, intro_content,language, source_url, user_id, created_time, updated_time, status
+
+star: id, project_id, user_id, created_time
+
+subscribe: id, sub_email, status, created_time
+
+comment: id, user_id, project_id, content,created_time
