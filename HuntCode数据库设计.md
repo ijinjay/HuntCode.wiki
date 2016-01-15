@@ -17,7 +17,7 @@ comment: id, user_id, project_id, content,created_time
 |id|long|自增id|
 |username|string|用户名|
 |email|string| 邮箱（唯一)|
-|password|string|密码|
+|password|string|密码（加密）|
 |avatar|string|头像地址|
 |created_time|datetime|创建时间|
 |updated_time|datetime|更新时间|
